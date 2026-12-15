@@ -1,0 +1,9 @@
+{
+  "min_context": 64000,
+  "input": ["text"],
+  "output": ["text"],
+  "features": ["structured_outputs"],
+  "input_tokens": 4000,
+  "output_tokens": 1000,
+  "max_usd": 0.003
+}
