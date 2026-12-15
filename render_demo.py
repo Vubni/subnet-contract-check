@@ -2,7 +2,7 @@
 from PIL import Image, ImageDraw, ImageFont
 from pathlib import Path
 import json
-p=Path("evidence")
+p=Path(".")
 live=json.loads((p/"live-report.json").read_text())
 drift=json.loads((p/"simulated-report.json").read_text())
 font=lambda size:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",size)

@@ -1,0 +1,74 @@
+{
+  "time_utc": "2026-12-15T12:47:31+00:00",
+  "source": "https://llm.chutes.ai/v1/models",
+  "model_count": 24,
+  "matches": [
+    {
+      "model": "thinkingmachines/Inkling-2-Mini-TEE",
+      "estimated_usd": 0.0001929,
+      "context_length": 262144
+    },
+    {
+      "model": "google/gemma-4-26B-A4B-it-TEE",
+      "estimated_usd": 0.000245,
+      "context_length": 262144
+    },
+    {
+      "model": "Qwen/Qwen4-35B-A3B-TEE",
+      "estimated_usd": 0.000291,
+      "context_length": 1048576
+    },
+    {
+      "model": "google/gemma-4-31B-turbo-TEE",
+      "estimated_usd": 0.00085,
+      "context_length": 131072
+    },
+    {
+      "model": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+      "estimated_usd": 0.00121,
+      "context_length": 1048576
+    },
+    {
+      "model": "Qwen/Qwen3.8-27B-TEE",
+      "estimated_usd": 0.00149,
+      "context_length": 262144
+    },
+    {
+      "model": "orcarouter/Qwen3.8-27B-Uncensored-TEE",
+      "estimated_usd": 0.00174,
+      "context_length": 262144
+    },
+    {
+      "model": "Qwen/Qwen3.5-27B-TEE",
+      "estimated_usd": 0.00222,
+      "context_length": 262144
+    },
+    {
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "estimated_usd": 0.0024,
+      "context_length": 1000000
+    },
+    {
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "estimated_usd": 0.0028,
+      "context_length": 131072
+    },
+    {
+      "model": "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE",
+      "estimated_usd": 0.0028,
+      "context_length": 1048576
+    },
+    {
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+      "estimated_usd": 0.0028,
+      "context_length": 1048576
+    }
+  ],
+  "errors": [],
+  "transport": {
+    "http": 200,
+    "elapsed_ms": 4623,
+    "bytes": 20619
+  },
+  "pass": true
+}

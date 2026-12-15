@@ -1,0 +1,377 @@
+{
+  "time_utc": "2026-12-15T12:48:13+00:00",
+  "source": "offline replay",
+  "model_count": 24,
+  "matches": [],
+  "errors": [
+    "no advertised model meets client policy"
+  ],
+  "transport": null,
+  "drift": {
+    "added": [],
+    "removed": [],
+    "changed": {
+      "Amazon-FMR/Ergo-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen3.5-27B-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen3.6-27B-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen3.8-2.4T-A95B": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen3.8-27B-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen3.8-Max-0902": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen4-35B-A3B-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "Qwen/Qwen4-Max": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "coder3101/gemma-4-31B-it-heretic-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "dealignai/GLM-5.3-Flash-UNCENSORED-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4-Pro-0813": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "google/gemma-4-26B-A4B-it-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "google/gemma-4-31B-turbo-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "moonshotai/Kimi-K2.7-Code": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "moonshotai/Kimi-K3-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "orcarouter/Qwen3.8-27B-Uncensored-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "thinkingmachines/Inkling-2-Mini-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "zai-org/GLM-5.1-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "zai-org/GLM-5.2-Fast": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "zai-org/GLM-5.2-TEE": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      },
+      "zai-org/GLM-5.3": {
+        "supported_features": {
+          "before": [
+            "json_mode",
+            "reasoning",
+            "structured_outputs",
+            "tools"
+          ],
+          "after": [
+            "json_mode",
+            "reasoning",
+            "tools"
+          ]
+        }
+      }
+    }
+  },
+  "pass": false
+}
